@@ -4,7 +4,7 @@
 ## 対応バージョン
 Minecraft JE 26.3
 ## 内容
-**lmb_hold_bot**:空気中で左クリックの長押しを検知できる軽量なdatapack
+**lmb_hold_bot**:ライトブロックの中で左クリックの長押しを検知できる軽量なdatapack
 
 **lmb_hold_bot_ultimate**:処理が重めだが、草の中や梯子の中でも左クリックの長押しを検知できるdatapack
 
